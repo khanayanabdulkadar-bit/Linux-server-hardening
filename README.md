@@ -1,5 +1,3 @@
-# Linux-server-hardening
-Ubuntu Server security hardening: firewall, fail2ban, SSH keys. Lynis score 56 to 77
 # Ubuntu Server Hardening
 
 Hardened a fresh Ubuntu Server 26.04 install and measured the result with the Lynis security audit.
